@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FinHUb.Com</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📊 Market Levels & Range Projector</h1>
+    <p class="disclaimer">Probabilistic projections — not financial advice.</p>
+
+    <div class="input-row">
+      <input id="symbol" placeholder="AAPL / BTC-USD / EURUSD=X / RELIANCE.NS" value="AAPL">
+      <button onclick="analyze()">Analyze</button>
+    </div>
+
+    <div id="loading" style="display:none;">Loading…</div>
+    <div id="error" class="error"></div>
+
+    <div id="dashboard" style="display:none;">
+      <h2 id="title"></h2>
+      <p id="bias"></p>
+
+      <div class="grid">
+        <div class="card"><h3>Levels</h3><pre id="levels"></pre></div>
+        <div class="card"><h3>Expected Range</h3><pre id="range"></pre></div>
+        <div class="card"><h3>Opening Range</h3><pre id="orb"></pre></div>
+        <div class="card"><h3>Turning Time Windows</h3><ul id="times"></ul></div>
+      </div>
+
+      <h3>📰 News</h3>
+      <ul id="news"></ul>
+    </div>
+  </div>
+  <script src="/static/script.js"></script>
+</body>
+</html>

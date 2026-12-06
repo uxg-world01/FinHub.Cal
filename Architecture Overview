@@ -1,0 +1,16 @@
+market-levels-app/
+├── .env
+├── .env.example
+├── requirements.txt
+├── app.py                 # Flask routes
+├── config.py              # Loads .env, validates API keys
+├── services/
+│   ├── data_service.py    # Unified data fetcher (multi-provider)
+│   ├── ta_service.py      # ATR, ADR, pivots, opening range
+│   ├── levels_engine.py   # Levels, range, turning points
+│   └── news_service.py    # Finance news + sentiment
+├── templates/
+│   └── index.html         # Single-page dashboard
+└── static/
+    ├── style.css
+    └── script.js
